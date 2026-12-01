@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode versions of the same colours. -->
+    <color name="brand_primary">#B4C5FF</color>
+    <color name="brand_on_primary">#102A66</color>
+    <color name="brand_primary_container">#2A4380</color>
+    <color name="brand_on_primary_container">#DCE3FF</color>
+    <color name="brand_secondary">#FFB86B</color>
+    <color name="brand_on_secondary">#4A2800</color>
+    <color name="brand_secondary_container">#6A3F00</color>
+    <color name="brand_on_secondary_container">#FFE3BE</color>
+    <color name="check_pass">#81C784</color>
+    <color name="check_fail">#EF9A9A</color>
+</resources>

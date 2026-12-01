@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Academic navy + amber. Light mode. -->
+    <color name="brand_primary">#2B4C9B</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="brand_primary_container">#DCE3FF</color>
+    <color name="brand_on_primary_container">#0A1A4A</color>
+    <color name="brand_secondary">#9A5B00</color>
+    <color name="brand_on_secondary">#FFFFFF</color>
+    <color name="brand_secondary_container">#FFE3BE</color>
+    <color name="brand_on_secondary_container">#2F1A00</color>
+    <!-- One colour per subject, used behind the subject symbols. -->
+    <color name="subject_programming">#3949AB</color>
+    <color name="subject_math">#00897B</color>
+    <color name="subject_science">#558B2F</color>
+    <color name="subject_english">#AD1457</color>
+    <color name="subject_research">#E65100</color>
+    <color name="subject_social">#6D4C41</color>
+    <!-- Credibility checklist -->
+    <color name="check_pass">#2E7D32</color>
+    <color name="check_fail">#C62828</color>
+</resources>
